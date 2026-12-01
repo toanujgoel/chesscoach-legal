@@ -42,4 +42,4 @@ On-device data stays until you uninstall the app or clear its storage. Third-par
 If this policy changes, we'll update this page and the "Last updated" date.
 
 ## Contact
-Questions or requests: **SUPPORT_EMAIL_PLACEHOLDER**
+Questions or requests: **[chesscoach.support@gmail.com](mailto:chesscoach.support@gmail.com)**

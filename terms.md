@@ -17,4 +17,4 @@ By downloading or using Chess Coach ("the app") you agree to these terms.
 6. **No warranty.** The app is provided "as is", without warranties of any kind, to the extent the law allows.
 7. **Limitation of liability.** To the extent the law allows, we are not liable for indirect or consequential losses arising from use of the app.
 8. **Changes.** We may update these terms; continuing to use the app means you accept the updated version.
-9. **Contact.** **SUPPORT_EMAIL_PLACEHOLDER**
+9. **Contact.** **[chesscoach.support@gmail.com](mailto:chesscoach.support@gmail.com)**
